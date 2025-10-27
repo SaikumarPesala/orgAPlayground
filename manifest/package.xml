@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>leadsInformationOnHomePage</members>
+        <name>LightningComponentBundle</name>
+    </types>
+    <types>
+        <members>LeadInformation</members>
+        <members>LeadInformation_Test</members>
+        <members>SyncContacts</members>
+        <members>SyncContacts_Test</members>
+        <name>ApexClass</name>
+    </types>
+    <version>65.0</version>
+</Package>
